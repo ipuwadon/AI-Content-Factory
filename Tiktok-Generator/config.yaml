@@ -1,0 +1,53 @@
+llm:
+  command: copilot
+  model: auto
+  timeout_seconds: 240
+  retries: 2
+  duration_retries: 1
+  available_tools:
+    - view
+  extra_args: []
+
+comfyui:
+  base_url: http://127.0.0.1:8188
+  workflow_path: 'C:\Users\LEGION\AI-Content-Factory\workflows\Generate-Image-from-Prompt.json'
+  positive_prompt_node: "2"
+  negative_prompt_node: "7"
+  save_image_node: "6"
+  seed_node: "4"
+  seed_input: seed
+  randomize_seed: true
+  latent_size_node: "3"
+  width_input: width
+  height_input: height
+  image_width: 512
+  image_height: 512
+  negative_prompt: "text, letters, words, numbers, captions, labels, watermark, logo, clutter, blurry, low quality, distorted"
+  timeout_seconds: 600
+  poll_interval_seconds: 2
+  retries: 2
+
+video:
+  width: 1080
+  height: 1920
+  fps: 30
+  motion: zoom_in
+  crf: 20
+
+text_timing:
+  words_per_minute: 120
+  minimum_scene_seconds: 4
+  target_seconds: 75
+
+logging:
+  level: INFO
+  file: generated/logs/run.log
+
+paths:
+  topic_file: content/topic.txt
+  scene_file: content/scene.json
+  images_dir: generated/images
+  subtitles_dir: generated/subtitles
+  videos_dir: generated/videos
+  music_dir: generated/music
+  music_library_dir: content/music

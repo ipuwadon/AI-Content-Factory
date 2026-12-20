@@ -1,0 +1,57 @@
+# Place at generated-images/examples/exists-vs-in-effects-fixed.yaml
+# Relative paths are resolved from this YAML file's directory.
+video:
+  name: exists-vs-in-effects-fixed
+  width: 720
+  height: 1280
+  fps: 24
+  duration: 20
+
+background:
+  image: 'generated-images/images/background.png'
+  fit: cover
+  effects:
+    - type: slow_zoom
+      start_scale: 1.0
+      end_scale: 1.30
+      duration: 10
+
+characters:
+  - id: main_mascot
+    image: 'generated-images/images/Main-Mascot.png'
+    width: 220
+    position: {x: 45, y: 780}
+    animation: {type: static}
+    effects:
+      - type: idle_bounce
+        amplitude: 3
+        speed: 0.6
+
+  - id: group_right
+    image: 'generated-images/images/Group-Friend.png'
+    width: 320
+    position: {x: 370, y: 820}
+    animation: {type: static}
+
+  - id: girl_mascot
+    image: 'generated-images/images/Girl-Mascot.png'
+    width: 155
+    position: {x: 295, y: -260}
+    animation:
+      type: slide_in
+      start_time: 3
+      duration: 2
+      target: {x: 295, y: 450}
+
+  - id: group_bottom
+    image: 'generated-images/images/Group-Friend.png'
+    width: 310
+    position: {x: 205, y: 1300}
+    animation:
+      type: slide_in
+      start_time: 9
+      duration: 3
+      target: {x: 205, y: 1030}
+
+output:
+  file: 'output/exists-vs-in-effects-fixed.mp4'

@@ -1,0 +1,9 @@
+{
+  "prompt": "2",
+  "negative_prompt": "7",
+  "seed": "4",
+  "width": "3",
+  "height": "3",
+  "batch_size": "3",
+  "output": "6"
+}
