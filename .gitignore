@@ -1,0 +1,45 @@
+# Generated results
+/output/
+**/output/
+**/results/
+**/generated/
+**/temp/
+/generated-images/images/
+
+# Generated media and image assets
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.tif
+*.tiff
+*.avif
+*.heic
+*.svg
+*.mp4
+*.m4v
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.srt
+*.vtt
+*.ass
+
+# Python and local environment files
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.py[cod]
+.env
+.env.*
+!.env.example
